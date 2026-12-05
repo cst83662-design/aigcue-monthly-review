@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "AICG_CarpathianMountains_1",
+    "name": "喀尔巴阡雪林",
+    "tags": [
+      "雪地",
+      "森林",
+      "冬季",
+      "枯树",
+      "岩石"
+    ],
+    "thumbnail": "media/AICG_CarpathianMountains_1.png?v=bf6f1311a29d",
+    "map": "Content/MetaScene/Scene/AICG_CarpathianMountains_1/Maps/AICG_CarpathianMountains_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AICG_CarpathianMountains_1/Maps/AICG_CarpathianMountains_1.umap"
+    ],
+    "description": "冬季林地，白雪覆盖地面和岩石，细高树干围合一条林间浅谷。",
+    "environment": "snowForest"
+  },
+  {
+    "id": "AIGC_AndILoveYouSoCottage",
+    "name": "暮色原野小屋",
+    "tags": [
+      "乡村",
+      "小屋",
+      "土路",
+      "雾气",
+      "暮色",
+      "暖光"
+    ],
+    "thumbnail": "media/AIGC_AndILoveYouSoCottage.png?v=61b844ee144f",
+    "map": "Content/MetaScene/Scene/AIGC_AndILoveYouSoCottage/Maps/AIGC_AndILoveYouSoCottage.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_AndILoveYouSoCottage/Maps/AIGC_AndILoveYouSoCottage.umap"
+    ],
+    "description": "雾气笼罩的乡野土路旁，一座暖灯亮起的独立小屋，远处树影隐入蓝灰色暮色。",
+    "environment": "ruralCottage"
+  },
+  {
+    "id": "AIGC_AppleTime",
+    "name": "穹顶科技展厅",
+    "tags": [
+      "室内",
+      "科技",
+      "展厅",
+      "穹顶",
+      "商业",
+      "反射地面"
+    ],
+    "thumbnail": "media/AIGC_AppleTime.png?v=e0235b45dcdc",
+    "map": "Content/MetaScene/Scene/AIGC_AppleTime/Maps/AIGC_AppleTime.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_AppleTime/Maps/AIGC_AppleTime.umap"
+    ],
+    "description": "挑高穹顶下的科技品牌展厅，中央发光标识、展示台与光洁反射地面形成开阔室内空间。",
+    "environment": "modernInterior"
+  },
+  {
+    "id": "AIGC_BeniHammad_1",
+    "name": "贝尼哈马德山堡遗址",
+    "tags": [
+      "遗址",
+      "沙漠",
+      "方塔",
+      "砂岩",
+      "碎石"
+    ],
+    "thumbnail": "media/AIGC_BeniHammad_1.png?v=0f4d89317913",
+    "map": "Content/MetaScene/Scene/AIGC_BeniHammad_1/Maps/AIGC_BeniHammad_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_BeniHammad_1/Maps/AIGC_BeniHammad_1.umap",
+      "Content/MetaScene/Scene/AIGC_BeniHammad_1/Maps/StageAI_AncientRoman_ruins_1.umap"
+    ],
+    "description": "赭红色残墙和方塔伫立在裸露砂岩上，近景为碎石和稀疏旱生植被。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "AIGC_Blqlszxyflxwsdjtzjjzq_1",
+    "name": "拱顶教堂中殿",
+    "tags": [
+      "室内",
+      "教堂",
+      "中殿",
+      "拱顶",
+      "石砖"
+    ],
+    "thumbnail": "media/AIGC_Blqlszxyflxwsdjtzjjzq_1.png?v=e6b1c1733f9f",
+    "map": "Content/MetaScene/Scene/AIGC_Blqlszxyflxwsdjtzjjzq_1/Maps/AIGC_Blqlszxyflxwsdjtzjjzq_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Blqlszxyflxwsdjtzjjzq_1/Maps/AIGC_Blqlszxyflxwsdjtzjjzq_1.umap"
+    ],
+    "description": "明亮的教堂中殿，长木椅沿中央石砖过道排列，尽头有高窗和拱形祭台。",
+    "environment": "churchInterior"
+  },
+  {
+    "id": "AIGC_Changcheng_1",
+    "name": "长城石门",
+    "tags": [
+      "城墙",
+      "山地",
+      "石板",
+      "拱门",
+      "遗址"
+    ],
+    "thumbnail": "media/AIGC_Changcheng_1.png?v=a52524e62b17",
+    "map": "Content/MetaScene/Scene/AIGC_Changcheng_1/Maps/AIGC_Changcheng_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Changcheng_1/Maps/AIGC_Changcheng_1.umap"
+    ],
+    "description": "浅灰石墙夹着铺石通道，前方可见城门拱洞与起伏的山坡。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "AIGC_DuckweedGathers",
+    "name": "烟柳湖畔木栈桥",
+    "tags": [
+      "自然",
+      "湖泊",
+      "柳树",
+      "木栈桥",
+      "草地",
+      "薄雾"
+    ],
+    "thumbnail": "media/AIGC_DuckweedGathers.png?v=cf2b57fca0c5",
+    "map": "Content/MetaScene/Scene/AIGC_DuckweedGathers/Maps/AIGC_DuckweedGathers.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_DuckweedGathers/Maps/AIGC_DuckweedGathers.umap"
+    ],
+    "description": "垂柳掩映的静谧湖岸，草地与小木栈桥延伸向水面，背景为薄雾山林。",
+    "environment": "garden"
+  },
+  {
+    "id": "AIGC_FarewellTwilightPavilion",
+    "name": "夕照山水送别亭",
+    "tags": [
+      "中式",
+      "亭阁",
+      "夕阳",
+      "石板",
+      "柳树",
+      "山水"
+    ],
+    "thumbnail": "media/AIGC_FarewellTwilightPavilion.png?v=627a9a885acc",
+    "map": "Content/MetaScene/Scene/AIGC_FarewellTwilightPavilion/Maps/AIGC_FarewellTwilightPavilion.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_FarewellTwilightPavilion/Maps/AIGC_FarewellTwilightPavilion.umap"
+    ],
+    "description": "夕阳照亮中式亭阁与湿润石板，近处垂柳和山石围合，远处山水隐约。",
+    "environment": "garden"
+  },
+  {
+    "id": "AIGC_FlowerFallBJ",
+    "name": "花落山间古亭",
+    "tags": [
+      "中式",
+      "园林",
+      "花树",
+      "石路",
+      "亭阁",
+      "山水"
+    ],
+    "thumbnail": "media/AIGC_FlowerFallBJ.png?v=f6087b032cdd",
+    "map": "Content/MetaScene/Scene/AIGC_FlowerFallBJ/Maps/AIGC_FlowerFallBJ.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_FlowerFallBJ/Maps/AIGC_FlowerFallBJ.umap"
+    ],
+    "description": "繁花树枝围合的中式山水庭园，弯曲石路通往水边亭阁与雾中青山。",
+    "environment": "garden"
+  },
+  {
+    "id": "AIGC_FourSeasonsSpr",
+    "name": "春樱滨水步道",
+    "tags": [
+      "樱花",
+      "春季",
+      "滨水",
+      "步道",
+      "城市",
+      "石板"
+    ],
+    "thumbnail": "media/AIGC_FourSeasonsSpr.png?v=e8615a5e2cea",
+    "map": "Content/MetaScene/Scene/AIGC_FourSeasonsSpr/Maps/AIGC_FourSeasonsSpr.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_FourSeasonsSpr/Maps/AIGC_FourSeasonsSpr.umap"
+    ],
+    "description": "粉色樱花沿滨水石板步道盛开，黑色护栏临水，远景可见朦胧城市轮廓。",
+    "environment": "urbanWater"
+  },
+  {
+    "id": "AIGC_Fujiantulou_1",
+    "name": "福建圆形土楼",
+    "tags": [
+      "福建",
+      "土楼",
+      "夯土",
+      "石墙",
+      "绿树"
+    ],
+    "thumbnail": "media/AIGC_Fujiantulou_1.png?v=6774045b9e1c",
+    "map": "Content/MetaScene/Scene/AIGC_Fujiantulou_1/Maps/AIGC_Fujiantulou_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Fujiantulou_1/Maps/AIGC_Fujiantulou_1.umap"
+    ],
+    "description": "环形土楼带深色挑檐，浅黄夯土墙围合入口，近景有树木和低矮石墙。",
+    "environment": "chineseArchitecture"
+  },
+  {
+    "id": "AIGC_HERMES01",
+    "name": "橙金精品展厅",
+    "tags": [
+      "室内",
+      "商业",
+      "精品",
+      "展厅",
+      "橙色",
+      "暖光"
+    ],
+    "thumbnail": "media/AIGC_HERMES01.png?v=925287a2665c",
+    "map": "Content/MetaScene/Scene/AIGC_HERMES01/Maps/AIGC_HERMES01.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_HERMES01/Maps/AIGC_HERMES01.umap"
+    ],
+    "description": "橙金色品牌精品展示空间，陈列台、暖色墙面与光洁地面营造明亮奢华的室内氛围。",
+    "environment": "modernInterior"
+  },
+  {
+    "id": "AIGC_HuangShan_1",
+    "name": "黄山松石溪谷",
+    "tags": [
+      "山地",
+      "松树",
+      "岩石",
+      "浅水",
+      "峡谷"
+    ],
+    "thumbnail": "media/AIGC_HuangShan_1.png?v=620cb12ae08b",
+    "map": "Content/MetaScene/Scene/AIGC_HuangShan_1/Maps/AIGC_HuangShan_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_HuangShan_1/Maps/AIGC_HuangShan.umap",
+      "Content/MetaScene/Scene/AIGC_HuangShan_1/Maps/AIGC_HuangShan_1.umap"
+    ],
+    "description": "灰色岩石和浅水占据近景，深绿松树伸展在岩壁之间。",
+    "environment": "greenValley"
+  },
+  {
+    "id": "AIGC_JiuzhaiValley_1",
+    "name": "九寨沟叠瀑",
+    "tags": [
+      "瀑布",
+      "蓝绿",
+      "水潭",
+      "林地",
+      "湿地"
+    ],
+    "thumbnail": "media/AIGC_JiuzhaiValley_1.png?v=4a1f8c9e839d",
+    "map": "Content/MetaScene/Scene/AIGC_JiuzhaiValley_1/Maps/AIGC_JiuzhaiValley_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_JiuzhaiValley_1/Maps/AIGC_JiuzhaiValley_01.umap",
+      "Content/MetaScene/Scene/AIGC_JiuzhaiValley_1/Maps/AIGC_JiuzhaiValley_1.umap"
+    ],
+    "description": "多股林间瀑布落入蓝绿色水潭，近岸为低矮的棕绿植被。",
+    "environment": "waterfall"
+  },
+  {
+    "id": "AIGC_Jmdxlhkgyj_1",
+    "name": "山坡石堡遗址",
+    "tags": [
+      "山城",
+      "塔楼",
+      "干旱",
+      "土路",
+      "石墙"
+    ],
+    "thumbnail": "media/AIGC_Jmdxlhkgyj_1.png?v=04f72b5d2a58",
+    "map": "Content/MetaScene/Scene/AIGC_Jmdxlhkgyj_1/Maps/AIGC_Jmdxlhkgyj_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Jmdxlhkgyj_1/Maps/AIGC_Jmdxlhkgyj_1.umap"
+    ],
+    "description": "石砌建筑和塔楼沿干燥山坡排布，前景有土路、浅色岩石和枯草。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "AIGC_LEGO_JungleTemple",
+    "name": "积木雨林神庙",
+    "tags": [
+      "积木",
+      "丛林",
+      "神庙",
+      "遗迹",
+      "绿植",
+      "卡通"
+    ],
+    "thumbnail": "media/AIGC_LEGO_JungleTemple.png?v=c2d45304e35c",
+    "map": "Content/MetaScene/Scene/AIGC_LEGO_JungleTemple/Maps/AIGC_LEGO_JungleTemple.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LEGO_JungleTemple/Maps/AIGC_LEGO_JungleTemple.umap"
+    ],
+    "description": "积木风格的绿色丛林包围石阶神庙，苔绿遗迹、巨树和暖色地面形成探险场景。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LGFlyingIsland",
+    "name": "积木云端花园城堡",
+    "tags": [
+      "积木",
+      "童话",
+      "城堡",
+      "花园",
+      "浮岛",
+      "热气球"
+    ],
+    "thumbnail": "media/AIGC_LGFlyingIsland.png?v=8f75585488ea",
+    "map": "Content/MetaScene/Scene/AIGC_LGFlyingIsland/Maps/AIGC_LGFlyingIsland.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LGFlyingIsland/Maps/AIGC_LGFlyingIsland.umap"
+    ],
+    "description": "明亮童话积木世界，花园步道通向粉色城堡，空中漂浮岛屿与热气球点缀蓝天。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LGHtfy",
+    "name": "积木田园风车",
+    "tags": [
+      "积木",
+      "风车",
+      "田园",
+      "花田",
+      "蓝天",
+      "乡村"
+    ],
+    "thumbnail": "media/AIGC_LGHtfy.png?v=329a117439f9",
+    "map": "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_LGHtfy.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AICG_JamilaGzmskzd.umap",
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_LGHtfy.umap",
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_LGXycz.umap",
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_Rqbhpsg.umap",
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_Rqbhsjy.umap",
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_Rqbsjyj.umap",
+      "Content/MetaScene/Scene/AIGC_LGHtfy/Maps/AIGC_Rqbxlss.umap"
+    ],
+    "description": "积木风车立于整齐田垄和花田之间，蓝天、绿树与开阔田园构成明亮乡村环境。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LGMymtfc",
+    "name": "积木夕阳麦田",
+    "tags": [
+      "积木",
+      "麦田",
+      "风车",
+      "夕阳",
+      "金色",
+      "田园"
+    ],
+    "thumbnail": "media/AIGC_LGMymtfc.png?v=892897ea2dba",
+    "map": "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_LGMymtfc.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AICG_JamilaGzmskzd.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_LGHtfy.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_LGMymtfc.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_LGXycz.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_Rqbhpsg.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_Rqbhsjy.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_Rqbsjyj.umap",
+      "Content/MetaScene/Scene/AIGC_LGMymtfc/Maps/AIGC_Rqbxlss.umap"
+    ],
+    "description": "金黄色积木麦田铺满前景，乡野风车与远山沐浴在暖色夕阳下。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LGStarRiver",
+    "name": "积木星河航天城",
+    "tags": [
+      "积木",
+      "航天",
+      "火箭",
+      "星空",
+      "道路",
+      "科幻"
+    ],
+    "thumbnail": "media/AIGC_LGStarRiver.png?v=9e018cb5e058",
+    "map": "Content/MetaScene/Scene/AIGC_LGStarRiver/Maps/AIGC_LGStarRiver.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LGStarRiver/Maps/AIGC_LGStarRiver.umap"
+    ],
+    "description": "积木航天发射场与白色火箭居中，宽阔道路通向发射台，背景为绚丽星河。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LGTeaLane",
+    "name": "积木樱花小镇",
+    "tags": [
+      "积木",
+      "樱花",
+      "小镇",
+      "街道",
+      "春季",
+      "卡通"
+    ],
+    "thumbnail": "media/AIGC_LGTeaLane.png?v=45540abef6f6",
+    "map": "Content/MetaScene/Scene/AIGC_LGTeaLane/Maps/AIGC_LGTeaLane.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LGTeaLane/Maps/AIGC_LGTeaLane.umap"
+    ],
+    "description": "积木樱花树夹道盛开，浅色铺地步道穿过整齐小镇建筑，天空明亮。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LGTulipField",
+    "name": "积木郁金香风车田",
+    "tags": [
+      "积木",
+      "郁金香",
+      "风车",
+      "花田",
+      "步道",
+      "蓝天"
+    ],
+    "thumbnail": "media/AIGC_LGTulipField.png?v=55c4e4f022d4",
+    "map": "Content/MetaScene/Scene/AIGC_LGTulipField/Maps/AIGC_LGTulipField.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LGTulipField/Maps/AIGC_LGTulipField.umap"
+    ],
+    "description": "彩色积木郁金香花田沿步道展开，红白风车与绿树排列在蓝天下。",
+    "environment": "fantasy"
+  },
+  {
+    "id": "AIGC_LionDomain",
+    "name": "蓝光雄狮舞台",
+    "tags": [
+      "室内",
+      "舞台",
+      "雄狮",
+      "蓝光",
+      "科技",
+      "镜面"
+    ],
+    "thumbnail": "media/AIGC_LionDomain.png?v=606a83d99537",
+    "map": "Content/MetaScene/Scene/AIGC_LionDomain/Maps/AIGC_LionDomain.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LionDomain/Maps/AIGC_LionDomain.umap"
+    ],
+    "description": "巨大蓝光雄狮形象悬于舞台中央，环形灯光与镜面地面构成冷色科技演出空间。",
+    "environment": "sciFiStage"
+  },
+  {
+    "id": "AIGC_LionSequence",
+    "name": "霓虹环幕舞台",
+    "tags": [
+      "室内",
+      "舞台",
+      "霓虹",
+      "通道",
+      "灯光",
+      "科幻"
+    ],
+    "thumbnail": "media/AIGC_LionSequence.png?v=2e7cfee176c2",
+    "map": "Content/MetaScene/Scene/AIGC_LionSequence/Maps/AIGC_LionSequence.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LionSequence/Maps/AIGC_LionSequence.umap"
+    ],
+    "description": "紫蓝霓虹通道延伸至环形巨幕，密集灯束与反射地面营造未来感演出舞台。",
+    "environment": "sciFiStage"
+  },
+  {
+    "id": "AIGC_LoveMe",
+    "name": "蓝夜城市观景台",
+    "tags": [
+      "城市",
+      "夜景",
+      "观景台",
+      "长椅",
+      "高楼",
+      "蓝色"
+    ],
+    "thumbnail": "media/AIGC_LoveMe.png?v=49eaf1ac244e",
+    "map": "Content/MetaScene/Scene/AIGC_LoveMe/Maps/AIGC_LoveMe.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LoveMe/Maps/AIGC_LoveMe.umap"
+    ],
+    "description": "高处石板观景台与长椅面向夜间城市，蓝色天幕下楼群灯火延伸至远方。",
+    "environment": "nightCity"
+  },
+  {
+    "id": "AIGC_LoveSicknessNorth",
+    "name": "北方古院落",
+    "tags": [
+      "中式",
+      "院落",
+      "灰瓦",
+      "石板",
+      "木门",
+      "古建"
+    ],
+    "thumbnail": "media/AIGC_LoveSicknessNorth.png?v=78d071eb8c1c",
+    "map": "Content/MetaScene/Scene/AIGC_LoveSicknessNorth/Maps/AIGC_LoveSicknessNorth.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_LoveSicknessNorth/Maps/AIGC_LoveSicknessNorth.umap"
+    ],
+    "description": "灰瓦屋檐围合的传统中式院落，石板地面、木门与院内树木形成安静庭院。",
+    "environment": "chineseArchitecture"
+  },
+  {
+    "id": "AIGC_MeetYouStation",
+    "name": "樱花夕照站台",
+    "tags": [
+      "车站",
+      "站台",
+      "樱花",
+      "夕阳",
+      "铁路",
+      "怀旧"
+    ],
+    "thumbnail": "media/AIGC_MeetYouStation.png?v=10ee2d2fb12a",
+    "map": "Content/MetaScene/Scene/AIGC_MeetYouStation/Maps/AIGC_MeetYouStation.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_MeetYouStation/Maps/AIGC_MeetYouStation.umap"
+    ],
+    "description": "夕阳下的铁路站台与长棚向远方延伸，樱花树与湿润路面带来温暖怀旧氛围。",
+    "environment": "trainStation"
+  },
+  {
+    "id": "AIGC_MoonlightCityMacao",
+    "name": "澳门月色旧街",
+    "tags": [
+      "城市",
+      "旧街",
+      "夜景",
+      "路灯",
+      "湿地面",
+      "高楼"
+    ],
+    "thumbnail": "media/AIGC_MoonlightCityMacao.png?v=76aad9e0a4ea",
+    "map": "Content/MetaScene/Scene/AIGC_MoonlightCityMacao/Maps/AIGC_MoonlightCityMacao.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_MoonlightCityMacao/Maps/AIGC_MoonlightCityMacao.umap"
+    ],
+    "description": "暖色路灯照亮旧式街屋和湿润道路，街道尽头可见滨水城市高楼与深蓝夜空。",
+    "environment": "nightCity"
+  },
+  {
+    "id": "AIGC_Plthjnkstlszx_1",
+    "name": "山城石屋街巷",
+    "tags": [
+      "山城",
+      "古镇",
+      "街巷",
+      "石墙",
+      "店铺"
+    ],
+    "thumbnail": "media/AIGC_Plthjnkstlszx_1.png?v=3cd62a1d9f8e",
+    "map": "Content/MetaScene/Scene/AIGC_Plthjnkstlszx_1/Maps/AIGC_Plthjnkstlszx_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Plthjnkstlszx_1/Maps/AIGC_Plthjnkstlszx_1.umap"
+    ],
+    "description": "两侧石屋夹出狭窄街巷，尽头可见山坡上的浅色建筑，近处有红顶小摊。",
+    "environment": "hillTown"
+  },
+  {
+    "id": "AIGC_PotalaPalace_1",
+    "name": "布达拉宫广场",
+    "tags": [
+      "藏式",
+      "宫殿",
+      "广场",
+      "红柱",
+      "石板"
+    ],
+    "thumbnail": "media/AIGC_PotalaPalace_1.png?v=3c3ad23a8318",
+    "map": "Content/MetaScene/Scene/AIGC_PotalaPalace_1/Maps/AIGC_PotalaPalace_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_PotalaPalace_1/Maps/AIGC_PotalaPalace.umap",
+      "Content/MetaScene/Scene/AIGC_PotalaPalace_1/Maps/AIGC_PotalaPalace_1.umap"
+    ],
+    "description": "红柱与石栏围合几何铺装广场，白墙红楼顺山势层叠。",
+    "environment": "chineseArchitecture"
+  },
+  {
+    "id": "AIGC_RB_EtherealValley‌",
+    "name": "山谷落地窗客厅",
+    "tags": [
+      "室内",
+      "客厅",
+      "落地窗",
+      "森林",
+      "山谷",
+      "沙发"
+    ],
+    "thumbnail": "media/AIGC_RB_EtherealValley‌.png?v=e4679c0192c8",
+    "map": "Content/MetaScene/Scene/AIGC_RB_EtherealValley‌/Maps/AIGC_RB_EtherealValley‌.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_RB_EtherealValley‌/Maps/AIGC_RB_EtherealValley‌.umap"
+    ],
+    "description": "宽大落地窗外为针叶林与山谷，室内低矮沙发、茶几和绿植组成自然色休闲客厅。",
+    "environment": "modernInterior"
+  },
+  {
+    "id": "AIGC_RB_‌SandyBeachHouse",
+    "name": "海滨圆形沙发露台",
+    "tags": [
+      "海岸",
+      "露台",
+      "沙发",
+      "现代",
+      "蓝天",
+      "海滩"
+    ],
+    "thumbnail": "media/AIGC_RB_‌SandyBeachHouse.png?v=9e32831edf03",
+    "map": "Content/MetaScene/Scene/AIGC_RB_‌SandyBeachHouse/Maps/AIGC_RB_‌SandyBeachHouse.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_RB_‌SandyBeachHouse/Maps/AIGC_RB_‌SandyBeachHouse.umap"
+    ],
+    "description": "明亮海岸旁的现代开放露台，彩色圆形座椅与低矮茶几面向礁石海滩和蓝色海面。",
+    "environment": "seasideTerrace"
+  },
+  {
+    "id": "AIGC_Rqbqymca",
+    "name": "青绿庭院会客区",
+    "tags": [
+      "庭院",
+      "沙发",
+      "会客区",
+      "绿植",
+      "花园",
+      "青绿"
+    ],
+    "thumbnail": "media/AIGC_Rqbqymca.png?v=b2b315731747",
+    "map": "Content/MetaScene/Scene/AIGC_Rqbqymca/Maps/AIGC_Rqbqymca.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Rqbqymca/Maps/AICG_JamilaGzmskzd.umap",
+      "Content/MetaScene/Scene/AIGC_Rqbqymca/Maps/AIGC_Rqbhpsg.umap",
+      "Content/MetaScene/Scene/AIGC_Rqbqymca/Maps/AIGC_Rqbhsjy.umap",
+      "Content/MetaScene/Scene/AIGC_Rqbqymca/Maps/AIGC_Rqbqcmw.umap",
+      "Content/MetaScene/Scene/AIGC_Rqbqymca/Maps/AIGC_Rqbqymca.umap"
+    ],
+    "description": "青绿色组合沙发与茶几设于浅色铺地会客区，背景花草与绿篱围合庭园。",
+    "environment": "seasideTerrace"
+  },
+  {
+    "id": "AIGC_SkylineLondon",
+    "name": "伦敦夜景拱窗客厅",
+    "tags": [
+      "室内",
+      "拱窗",
+      "客厅",
+      "夜景",
+      "城市",
+      "河岸"
+    ],
+    "thumbnail": "media/AIGC_SkylineLondon.png?v=baecde47c23c",
+    "map": "Content/MetaScene/Scene/AIGC_SkylineLondon/Maps/AIGC_SkylineLondon.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_SkylineLondon/Maps/AIGC_SkylineLondon.umap"
+    ],
+    "description": "深色室内空间以连续拱窗面向夜间城市水岸，窗外灯火与室内低矮家具形成明暗对比。",
+    "environment": "modernInterior"
+  },
+  {
+    "id": "AIGC_SoManyPeopleCity",
+    "name": "金色城市大道",
+    "tags": [
+      "城市",
+      "大道",
+      "高楼",
+      "商铺",
+      "金色",
+      "日落"
+    ],
+    "thumbnail": "media/AIGC_SoManyPeopleCity.png?v=d57dac859dff",
+    "map": "Content/MetaScene/Scene/AIGC_SoManyPeopleCity/Maps/AIGC_SoManyPeopleCity.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_SoManyPeopleCity/Maps/AIGC_SoManyPeopleCity.umap"
+    ],
+    "description": "高楼夹峙的城市大道沐浴金色低角度阳光，街边商铺与车辆呈现现代都会氛围。",
+    "environment": "urbanStreet"
+  },
+  {
+    "id": "AIGC_SuzhouGardens_01",
+    "name": "苏州园林石径",
+    "tags": [
+      "中式",
+      "园林",
+      "假山",
+      "石阶",
+      "绿植"
+    ],
+    "thumbnail": "media/AIGC_SuzhouGardens_01.png?v=5bf262224a23",
+    "map": "Content/MetaScene/Scene/AIGC_SuzhouGardens_01/Maps/AIGC_SuzhouGardens_01.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_SuzhouGardens_01/Maps/AIGC_SuzhouGardens_01.umap"
+    ],
+    "description": "中式园林小径穿过奇石与灌木，石阶通向被树木半掩的建筑。",
+    "environment": "garden"
+  },
+  {
+    "id": "AIGC_Terrace",
+    "name": "绿荫海景露台",
+    "tags": [
+      "海景",
+      "露台",
+      "石墙",
+      "树荫",
+      "石板",
+      "蓝天"
+    ],
+    "thumbnail": "media/AIGC_Terrace.png?v=4a91d73a0d1a",
+    "map": "Content/MetaScene/Scene/AIGC_Terrace/Maps/AIGC_Terrace.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_Terrace/Maps/AIGC_Terrace.umap"
+    ],
+    "description": "石砌露台与低墙位于浓密绿荫下，前景铺地宽阔，远处可见明亮海面与蓝天。",
+    "environment": "seasideTerrace"
+  },
+  {
+    "id": "AIGC_ThanksAutumnRiverside",
+    "name": "秋日滨水落霞",
+    "tags": [
+      "滨水",
+      "夕阳",
+      "平台",
+      "栏杆",
+      "秋季",
+      "云霞"
+    ],
+    "thumbnail": "media/AIGC_ThanksAutumnRiverside.png?v=78f6d79ee8f5",
+    "map": "Content/MetaScene/Scene/AIGC_ThanksAutumnRiverside/Maps/AIGC_ThanksAutumnRiverside.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_ThanksAutumnRiverside/Maps/AIGC_ThanksAutumnRiverside.umap"
+    ],
+    "description": "栏杆旁的开阔滨水平台正对落日，秋草点缀前景，暖色云霞倒映在水面。",
+    "environment": "urbanWater"
+  },
+  {
+    "id": "AIGC_ThePastTwilightStreet",
+    "name": "落日樱花旧街",
+    "tags": [
+      "街道",
+      "樱花",
+      "夕阳",
+      "旧街",
+      "石板",
+      "怀旧"
+    ],
+    "thumbnail": "media/AIGC_ThePastTwilightStreet.png?v=b98366601772",
+    "map": "Content/MetaScene/Scene/AIGC_ThePastTwilightStreet/Maps/AIGC_ThePastTwilightStreet.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_ThePastTwilightStreet/Maps/AIGC_ThePastTwilightStreet.umap"
+    ],
+    "description": "樱花枝条与传统街屋夹出石板街道，橙红夕阳照亮远处，近景铺地带有柔和反射。",
+    "environment": "urbanStreet"
+  },
+  {
+    "id": "AIGC_WealthTemple",
+    "name": "林间祈福古庙",
+    "tags": [
+      "中式",
+      "寺庙",
+      "红柱",
+      "石板",
+      "院落",
+      "祈福"
+    ],
+    "thumbnail": "media/AIGC_WealthTemple.png?v=71d43d2d8ad3",
+    "map": "Content/MetaScene/Scene/AIGC_WealthTemple/Maps/AIGC_WealthTemple.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_WealthTemple/Maps/AIGC_WealthTemple.umap"
+    ],
+    "description": "绿树环绕的中式庙宇正对宽阔石板前院，红柱、金色屋檐与香炉构成庄重氛围。",
+    "environment": "chineseArchitecture"
+  },
+  {
+    "id": "AIGC_WhiteMoonWindow",
+    "name": "月光落地窗室内",
+    "tags": [
+      "室内",
+      "月光",
+      "落地窗",
+      "夜景",
+      "水面",
+      "反射"
+    ],
+    "thumbnail": "media/AIGC_WhiteMoonWindow.png?v=919be3c5b43c",
+    "map": "Content/MetaScene/Scene/AIGC_WhiteMoonWindow/Maps/AIGC_WhiteMoonWindow.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_WhiteMoonWindow/Maps/AIGC_WhiteMoonWindow.umap"
+    ],
+    "description": "深色弧形室内空间面向整幅落地窗，窗外月光照亮水面，室内地面映出冷色光影。",
+    "environment": "modernInterior"
+  },
+  {
+    "id": "AIGC_YouarehereBridge",
+    "name": "水乡石桥古街",
+    "tags": [
+      "中式",
+      "水乡",
+      "石桥",
+      "古街",
+      "灰瓦",
+      "石板"
+    ],
+    "thumbnail": "media/AIGC_YouarehereBridge.png?v=c2b9f09c8a3e",
+    "map": "Content/MetaScene/Scene/AIGC_YouarehereBridge/Maps/AIGC_YouarehereBridge.umap",
+    "maps": [
+      "Content/MetaScene/Scene/AIGC_YouarehereBridge/Maps/AIGC_YouarehereBridge.umap"
+    ],
+    "description": "灰瓦木屋沿水道排列，拱形石桥连接两岸，柳树与远山构成安静水乡街景。",
+    "environment": "garden"
+  },
+  {
+    "id": "StageAI_AncientRoman_ruins_1",
+    "name": "古罗马石拱遗址",
+    "tags": [
+      "古罗马",
+      "遗址",
+      "拱门",
+      "暖光",
+      "枯草"
+    ],
+    "thumbnail": "media/StageAI_AncientRoman_ruins_1.png?v=6268daf7a168",
+    "map": "Content/MetaScene/Scene/StageAI_AncientRoman_ruins_1/Maps/StageAI_AncientRoman_ruins_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_AncientRoman_ruins_1/Maps/StageAI_AncientRoman_ruins.umap",
+      "Content/MetaScene/Scene/StageAI_AncientRoman_ruins_1/Maps/StageAI_AncientRoman_ruins_1.umap",
+      "Content/MetaScene/Scene/StageAI_AncientRoman_ruins_1/Maps/StageAI_AncientRoman_ruins_2.umap"
+    ],
+    "description": "连排石拱和残墙围合干草地，暖光从中央拱洞照入。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "StageAI_Clement",
+    "name": "克莱芒",
+    "tags": [
+      "遗址",
+      "庭院",
+      "石柱",
+      "尖塔",
+      "石板",
+      "建筑",
+      "历史",
+      "人文"
+    ],
+    "thumbnail": "media/StageAI_Clement.png?v=4985ba715f12",
+    "map": "Content/MetaScene/Scene/StageAI_Clement/Maps/StageAI_Clement.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Clement/Maps/StageAI_Clement.umap"
+    ],
+    "description": "碎石铺地的古建筑庭院，近景为残柱与墙体，远处可见尖塔。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "StageAI_DianCui",
+    "name": "点翠",
+    "tags": [
+      "中式",
+      "室内",
+      "展陈",
+      "点翠",
+      "展柜",
+      "暖光",
+      "中国",
+      "古风",
+      "首饰"
+    ],
+    "thumbnail": "media/StageAI_DianCui.png?v=2f19bf3a4449",
+    "map": "Content/MetaScene/Scene/StageAI_DianCui/Maps/StageAI_DianCui.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_DianCui/Maps/StageAI_DianCui.umap"
+    ],
+    "description": "暖光室内陈列蓝绿色点翠饰品，拱形框架和玻璃展柜围合反光地面。",
+    "environment": "exhibit"
+  },
+  {
+    "id": "StageAI_Eggenberg",
+    "name": "埃根贝格宫",
+    "tags": [
+      "欧洲",
+      "宫殿",
+      "庭院",
+      "石阶",
+      "古典",
+      "庭园",
+      "巴洛克"
+    ],
+    "thumbnail": "media/StageAI_Eggenberg.png?v=06318c877499",
+    "map": "Content/MetaScene/Scene/StageAI_Eggenberg/Maps/StageAI_Eggenberg.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Eggenberg/Maps/StageAI_Eggenberg.umap"
+    ],
+    "description": "石阶穿过狭长庭院通向浅色宫殿立面，两侧为石墙与古典建筑。",
+    "environment": "palace"
+  },
+  {
+    "id": "StageAI_Egyptian03",
+    "name": "埃及神庙遗址03",
+    "tags": [
+      "埃及",
+      "神庙",
+      "遗址",
+      "砂岩",
+      "石柱",
+      "沙地"
+    ],
+    "thumbnail": "media/StageAI_Egyptian03.png?v=6846522a44ab",
+    "map": "Content/MetaScene/Scene/StageAI_Egyptian03/Maps/StageAI_Egyptian03.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Egyptian03/Maps/StageAI_Egyptian03.umap"
+    ],
+    "description": "沙地与碎石间伫立砂岩神庙残墙和高大石柱，雕刻立面在明亮蓝天下形成古代遗址空间。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "StageAI_EgyptianTemple_1",
+    "name": "埃及砂岩神庙",
+    "tags": [
+      "埃及",
+      "神庙",
+      "砂岩",
+      "石柱",
+      "石砖"
+    ],
+    "thumbnail": "media/StageAI_EgyptianTemple_1.png?v=922a1c9d629e",
+    "map": "Content/MetaScene/Scene/StageAI_EgyptianTemple_1/Maps/StageAI_EgyptianTemple_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_EgyptianTemple_1/Maps/StageAI_EgyptianTemple.umap",
+      "Content/MetaScene/Scene/StageAI_EgyptianTemple_1/Maps/StageAI_EgyptianTemple_1.umap"
+    ],
+    "description": "砂岩神庙两侧高墙和石柱夹出轴线通道，地面为浅棕石砖。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "StageAI_EiffelTower",
+    "name": "埃菲尔铁塔",
+    "tags": [
+      "欧洲",
+      "河岸",
+      "石栏",
+      "桥梁",
+      "铁塔",
+      "巴黎",
+      "城市",
+      "开阔"
+    ],
+    "thumbnail": "media/StageAI_EiffelTower.png?v=1320330df110",
+    "map": "Content/MetaScene/Scene/StageAI_EiffelTower/Maps/StageAI_EiffelTower.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_EiffelTower/Maps/StageAI_EiffelTower.umap"
+    ],
+    "description": "河岸石栏俯瞰河道和桥梁，埃菲尔铁塔立在远景蓝天下。",
+    "environment": "urbanWater"
+  },
+  {
+    "id": "StageAI_Ennedi",
+    "name": "恩内迪高原",
+    "tags": [
+      "自然",
+      "洞穴",
+      "沙漠",
+      "砂岩",
+      "峡谷"
+    ],
+    "thumbnail": "media/StageAI_Ennedi.png?v=6d9e218e3437",
+    "map": "Content/MetaScene/Scene/StageAI_Ennedi/Maps/StageAI_Ennedi.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Ennedi/Maps/StageAI_Ennedi.umap"
+    ],
+    "description": "深色砂岩洞口框住日照下的岩谷，前景是碎石与沙地。",
+    "environment": "desert"
+  },
+  {
+    "id": "StageAI_EuropeanHotSpringPools_1",
+    "name": "欧式柱廊温泉",
+    "tags": [
+      "欧洲",
+      "温泉",
+      "水池",
+      "石柱",
+      "雕像"
+    ],
+    "thumbnail": "media/StageAI_EuropeanHotSpringPools_1.png?v=f982a9430b0c",
+    "map": "Content/MetaScene/Scene/StageAI_EuropeanHotSpringPools_1/Maps/StageAI_EuropeanHotSpringPools_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_EuropeanHotSpringPools_1/Maps/StageAI_EuropeanHotSpringPools.umap",
+      "Content/MetaScene/Scene/StageAI_EuropeanHotSpringPools_1/Maps/StageAI_EuropeanHotSpringPools_1.umap"
+    ],
+    "description": "古典石柱、雕像与植物围合浅绿色水池，近景可见池岸石材。",
+    "environment": "bath"
+  },
+  {
+    "id": "StageAI_GlacierPark",
+    "name": "冰川国家公园",
+    "tags": [
+      "自然",
+      "冰川",
+      "雪地",
+      "山地",
+      "帐篷",
+      "湖泊"
+    ],
+    "thumbnail": "media/StageAI_GlacierPark.png?v=d7c5add7e0a8",
+    "map": "Content/MetaScene/Scene/StageAI_GlacierPark/Maps/StageAI_GlacierPark.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_GlacierPark/Maps/StageAI_GlacierPark.umap"
+    ],
+    "description": "雪坡伸向蓝白冰川，红色帐篷在开阔雪地上形成鲜明对比。",
+    "environment": "ice"
+  },
+  {
+    "id": "StageAI_GrandPlaceBrussels",
+    "name": "布鲁塞尔大广场",
+    "tags": [
+      "欧洲",
+      "古典",
+      "石板",
+      "广场",
+      "历史",
+      "城市",
+      "建筑"
+    ],
+    "thumbnail": "media/StageAI_GrandPlaceBrussels.png?v=3e05b4325b25",
+    "map": "Content/MetaScene/Scene/StageAI_GrandPlaceBrussels/Maps/StageAI_GrandPlaceBrussels.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_GrandPlaceBrussels/Maps/StageAI_GrandPlaceBrussels.umap",
+      "Content/MetaScene/Scene/StageAI_GrandPlaceBrussels/Maps/StageAI_GrandPlaceBrussels02.umap"
+    ],
+    "description": "开阔石板广场由连续华丽的历史建筑围合，前景可见石质台座。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_HeardIsland",
+    "name": "赫德岛",
+    "tags": [
+      "自然",
+      "冰川",
+      "海岸",
+      "碎冰",
+      "雪山",
+      "岛屿",
+      "火山"
+    ],
+    "thumbnail": "media/StageAI_HeardIsland.png?v=86858550d6bb",
+    "map": "Content/MetaScene/Scene/StageAI_HeardIsland/Maps/StageAI_HeardIsland.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_HeardIsland/Maps/StageAI_HeardIsland.umap"
+    ],
+    "description": "浅蓝水面漂着碎冰，白色冰岸与雪山延伸到多云远景。",
+    "environment": "ice"
+  },
+  {
+    "id": "StageAI_Iguassu",
+    "name": "伊瓜苏瀑布",
+    "tags": [
+      "自然",
+      "瀑布",
+      "峡谷",
+      "水雾",
+      "绿植",
+      "雨林",
+      "植被"
+    ],
+    "thumbnail": "media/StageAI_Iguassu.png?v=39df64d05e59",
+    "map": "Content/MetaScene/Scene/StageAI_Iguassu/Maps/StageAI_Iguassu.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Iguassu/Maps/StageAI_Iguassu.umap"
+    ],
+    "description": "宽阔瀑布越过岩崖，水雾填满谷地，前景为岩石和灌木。",
+    "environment": "waterfall"
+  },
+  {
+    "id": "StageAI_Katterburg",
+    "name": "卡特堡",
+    "tags": [
+      "欧洲",
+      "宫殿",
+      "古典",
+      "花园",
+      "柱廊",
+      "城堡",
+      "建筑",
+      "历史"
+    ],
+    "thumbnail": "media/StageAI_Katterburg.png?v=c214332afa97",
+    "map": "Content/MetaScene/Scene/StageAI_Katterburg/Maps/StageAI_Katterburg.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Katterburg/Maps/StageAI_Katterburg.umap"
+    ],
+    "description": "从石柱廊和栏杆向外望，前方是对称花园和浅黄色宫殿。",
+    "environment": "palace"
+  },
+  {
+    "id": "StageAI_Krumlov",
+    "name": "克鲁姆洛夫",
+    "tags": [
+      "欧洲",
+      "古镇",
+      "广场",
+      "石板",
+      "彩色立面",
+      "历史",
+      "建筑",
+      "街道"
+    ],
+    "thumbnail": "media/StageAI_Krumlov.png?v=8283bc4e44ab",
+    "map": "Content/MetaScene/Scene/StageAI_Krumlov/Maps/StageAI_Krumlov.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Krumlov/Maps/StageAI_Krumlov.umap"
+    ],
+    "description": "彩色山墙建筑环绕鹅卵石广场，近处可见石质喷泉边缘。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_Money",
+    "name": "钱币",
+    "tags": [
+      "室内",
+      "展陈",
+      "钱币",
+      "暖光",
+      "台座"
+    ],
+    "thumbnail": "media/StageAI_Money.png?v=33144e926fd8",
+    "map": "Content/MetaScene/Scene/StageAI_Money/Maps/StageAI_Money.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Money/Maps/StageAI_Money.umap"
+    ],
+    "description": "暖铜色灯光照亮弧形室内展厅，钱币展品立在圆形台座上，地面反光。",
+    "environment": "exhibit"
+  },
+  {
+    "id": "StageAI_Notre_DameCathedralinTournai_1",
+    "name": "图尔奈圣母大教堂",
+    "tags": [
+      "欧洲",
+      "教堂",
+      "广场",
+      "石材",
+      "雕塑"
+    ],
+    "thumbnail": "media/StageAI_Notre_DameCathedralinTournai_1.png?v=83c0a29358c9",
+    "map": "Content/MetaScene/Scene/StageAI_Notre_DameCathedralinTournai_1/Maps/StageAI_Notre_DameCathedralinTournai_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Notre_DameCathedralinTournai_1/Maps/StageAI_Notre_DameCathedralinTournai_1.umap"
+    ],
+    "description": "浅色教堂高大的石砌立面面向开阔广场，近处是深色雕塑。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_Olomouc",
+    "name": "奥洛穆茨",
+    "tags": [
+      "欧洲",
+      "古城",
+      "广场",
+      "石板",
+      "纪念柱",
+      "建筑"
+    ],
+    "thumbnail": "media/StageAI_Olomouc.png?v=fdac6a38a456",
+    "map": "Content/MetaScene/Scene/StageAI_Olomouc/Maps/StageAI_Olomouc.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Olomouc/Maps/StageAI_Olomouc.umap"
+    ],
+    "description": "高耸纪念柱立在铺石广场中央，历史街区和路灯环绕四周。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_OuroPreto_01",
+    "name": "欧鲁普雷图双塔广场",
+    "tags": [
+      "教堂",
+      "广场",
+      "棕榈",
+      "波纹铺装",
+      "双塔"
+    ],
+    "thumbnail": "media/StageAI_OuroPreto_01.png?v=efb5ac37c4dd",
+    "map": "Content/MetaScene/Scene/StageAI_OuroPreto_01/Maps/StageAI_OuroPreto_01.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_OuroPreto_01/Maps/StageAI_OuroPreto.umap",
+      "Content/MetaScene/Scene/StageAI_OuroPreto_01/Maps/StageAI_OuroPreto01.umap",
+      "Content/MetaScene/Scene/StageAI_OuroPreto_01/Maps/StageAI_OuroPreto02.umap",
+      "Content/MetaScene/Scene/StageAI_OuroPreto_01/Maps/StageAI_OuroPreto_01.umap",
+      "Content/MetaScene/Scene/StageAI_OuroPreto_01/Maps/StageAI_WestLake02.umap"
+    ],
+    "description": "黑白波纹石铺广场面向双塔教堂，旁有棕榈和浅色低层建筑。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_Paharpur",
+    "name": "帕哈尔普尔",
+    "tags": [
+      "南亚",
+      "遗址",
+      "寺院",
+      "砖砌",
+      "石柱",
+      "草地",
+      "建筑",
+      "历史"
+    ],
+    "thumbnail": "media/StageAI_Paharpur.png?v=6ce3e23bd4d2",
+    "map": "Content/MetaScene/Scene/StageAI_Paharpur/Maps/StageAI_Paharpur.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Paharpur/Maps/StageAI_Paharpur.umap"
+    ],
+    "description": "两根浅色石柱框住砖砌金字塔形遗迹，周围是日照草地。",
+    "environment": "dryRuins"
+  },
+  {
+    "id": "StageAI_RockyMountains",
+    "name": "落基山脉",
+    "tags": [
+      "自然",
+      "山地",
+      "湖泊",
+      "松林",
+      "雪山",
+      "森林",
+      "岩石"
+    ],
+    "thumbnail": "media/StageAI_RockyMountains.png?v=bcaacfefd53c",
+    "map": "Content/MetaScene/Scene/StageAI_RockyMountains/Maps/StageAI_RockyMountains.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_RockyMountains/Maps/StageAI_RockyMountains.umap"
+    ],
+    "description": "蓝绿色湖泊被松林和峭峻雪山围绕，近岸有岩石与草木。",
+    "environment": "mountainLake"
+  },
+  {
+    "id": "StageAI_RomanBath_1",
+    "name": "古罗马柱廊浴场",
+    "tags": [
+      "古罗马",
+      "浴场",
+      "水池",
+      "石柱",
+      "暖光"
+    ],
+    "thumbnail": "media/StageAI_RomanBath_1.png?v=3b80309c4f92",
+    "map": "Content/MetaScene/Scene/StageAI_RomanBath_1/Maps/StageAI_RomanBath_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_RomanBath_1/Maps/StageAI_RomanBath.umap",
+      "Content/MetaScene/Scene/StageAI_RomanBath_1/Maps/StageAI_RomanBath_1.umap"
+    ],
+    "description": "浅色石柱围绕发亮的池水，暖阳从柱廊间洒向湿润铺地。",
+    "environment": "bath"
+  },
+  {
+    "id": "StageAI_Santuario_do_Bom_Jesus_1",
+    "name": "山上仁慈耶稣圣所",
+    "tags": [
+      "欧洲",
+      "教堂",
+      "草坡",
+      "石阶",
+      "双塔"
+    ],
+    "thumbnail": "media/StageAI_Santuario_do_Bom_Jesus_1.png?v=b8b4d731595c",
+    "map": "Content/MetaScene/Scene/StageAI_Santuario_do_Bom_Jesus_1/Maps/StageAI_Santuario_do_Bom_Jesus_1.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Santuario_do_Bom_Jesus_1/Maps/StageAI_Santuario_do_Bom_Jesus.umap",
+      "Content/MetaScene/Scene/StageAI_Santuario_do_Bom_Jesus_1/Maps/StageAI_Santuario_do_Bom_Jesus_1.umap"
+    ],
+    "description": "白色双塔教堂立在绿色斜坡上，石阶和栏杆沿山势展开。",
+    "environment": "palace"
+  },
+  {
+    "id": "StageAI_Sibenik",
+    "name": "希贝尼克",
+    "tags": [
+      "欧洲",
+      "古城",
+      "教堂",
+      "坡道",
+      "石板",
+      "街道",
+      "海岸"
+    ],
+    "thumbnail": "media/StageAI_Sibenik.png?v=ec27a28b32cb",
+    "map": "Content/MetaScene/Scene/StageAI_Sibenik/Maps/StageAI_Sibenik.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Sibenik/Maps/StageAI_Sibenik.umap"
+    ],
+    "description": "石铺坡道通向雕花石砌教堂，前景有盆栽和低矮石墙。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_Venice",
+    "name": "威尼斯",
+    "tags": [
+      "欧洲",
+      "水城",
+      "运河",
+      "古典",
+      "圆顶",
+      "石岸",
+      "建筑",
+      "古城"
+    ],
+    "thumbnail": "media/StageAI_Venice.png?v=810f654cac52",
+    "map": "Content/MetaScene/Scene/StageAI_Venice/Maps/StageAI_Venice.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_Venice/Maps/StageAI_Venice.umap"
+    ],
+    "description": "浅蓝运河两岸为古典建筑，远处有白色圆顶，前景可见沿河栏杆。",
+    "environment": "urbanWater"
+  },
+  {
+    "id": "StageAI_ViennaCentre",
+    "name": "维也纳中心",
+    "tags": [
+      "欧洲",
+      "古典",
+      "石板",
+      "广场",
+      "教堂",
+      "马车",
+      "建筑",
+      "历史",
+      "城市"
+    ],
+    "thumbnail": "media/StageAI_ViennaCentre.png",
+    "map": "Content/MetaScene/Scene/StageAI_ViennaCentre/Maps/StageAI_ViennaCentre.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_ViennaCentre/Maps/StageAI_ViennaCentre.umap"
+    ],
+    "description": "暖色石板广场紧邻高耸教堂立面，右侧可见马车。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_ViennaHistoricCentre",
+    "name": "维也纳历史中心",
+    "tags": [
+      "欧洲",
+      "哥特",
+      "教堂",
+      "古城",
+      "街道",
+      "石板",
+      "古典",
+      "建筑",
+      "广场"
+    ],
+    "thumbnail": "media/StageAI_ViennaHistoricCentre.png?v=02f16635e502",
+    "map": "Content/MetaScene/Scene/StageAI_ViennaHistoricCentre/Maps/StageAI_ViennaHistoricCentre.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_ViennaHistoricCentre/Maps/StageAI_ViennaHistoricCentre.umap"
+    ],
+    "description": "宽阔浅色石板街道延伸至哥特式教堂，两侧为历史建筑。",
+    "environment": "citySquare"
+  },
+  {
+    "id": "StageAI_WestLake_01",
+    "name": "西湖烟雨石桥",
+    "tags": [
+      "中式",
+      "西湖",
+      "薄雾",
+      "湖泊",
+      "石桥",
+      "石板"
+    ],
+    "thumbnail": "media/StageAI_WestLake_01.png?v=7a43c9b00321",
+    "map": "Content/MetaScene/Scene/StageAI_WestLake_01/Maps/StageAI_WestLake_01.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_WestLake_01/Maps/StageAI_WestLake_01.umap"
+    ],
+    "description": "树木掩映下的石板平台面向薄雾湖面，远处可见单拱石桥与山林。",
+    "environment": "garden"
+  },
+  {
+    "id": "StageAI_vihara_01",
+    "name": "林间草地石径",
+    "tags": [
+      "自然",
+      "草地",
+      "石径",
+      "林地",
+      "水面",
+      "岩石"
+    ],
+    "thumbnail": "media/StageAI_vihara_01.png?v=8915ece81de6",
+    "map": "Content/MetaScene/Scene/StageAI_vihara_01/Maps/StageAI_vihara_01.umap",
+    "maps": [
+      "Content/MetaScene/Scene/StageAI_vihara_01/Maps/StageAI_vihara.umap",
+      "Content/MetaScene/Scene/StageAI_vihara_01/Maps/StageAI_vihara01.umap",
+      "Content/MetaScene/Scene/StageAI_vihara_01/Maps/StageAI_vihara_01.umap"
+    ],
+    "description": "不规则石板小径穿过鲜绿草地，前方有水面与林木环绕的岩石。",
+    "environment": "greenValley"
+  }
+]
